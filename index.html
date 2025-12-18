@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário online para documentar os principais dados, perfil, hábitos e gotos de cada pessoa.">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <header>
+        <h1>Formulário Online</h1>
+    </header>
+    <main>
+        <form action="" method="get">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" required>
+                <p class="aviso">*obrigatório</p>
+                <br>
+                <label for="age">Idade:</label>
+                <input type="number" id="age" name="age" min="12" max="100" required>
+                <p class="aviso">*obrigatório</p>
+                <br>
+                <label for="birthDate">Data de nascimento:</label>
+                <input type="date" id="birthDate" name="birthDate">
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <br>
+                <label for="phoneNumber">Número de telefone:</label>
+                <input type="tel" id="phoneNumber" name="phoneNumber" pattern="[0-9]{11}" placeholder="(11)11111-1111">
+                <br>
+                <label for="frontImage">Documento (frente):</label>
+                <input type="file" accept="image/*" id="frontImage" name="frontImage">
+                <br>
+                <label for="backImage">Documento (verso):</label>
+                <input type="file" accept="image/*" id="backImage" name="backImage">
+            </fieldset>
+
+            <fieldset>
+                <legend>Perfil</legend>
+                <input type="radio" id="masculino" name="gender" value="masculino">
+                <label for="masculino">Masculino</label>
+                <input type="radio" id="feminino" name="gender" value="feminino">
+                <label for="feminino">Feminino</label>
+                <br>
+                <label for="status">Estado Civil:</label>
+                <select id="status" name="status">
+                    <option value="notInformed">Selecione...</option>
+                    <option value="casado">Casado</option>
+                    <option value="solteiro">Solteiro</option>
+                </select>
+                <br>
+                <label for="state">Estado:</label>
+                <select id="state" name="state">
+                    <option value="notInformed"></option>
+                    <option value="AC">AC</option>
+                    <option value="AL">AL</option>
+                    <option value="AP">AP</option>
+                    <option value="AM">AM</option>
+                    <option value="BA">BA</option>
+                    <option value="CE">CE</option>
+                    <option value="DF">DF</option>
+                    <option value="ES">ES</option>
+                    <option value="GO">GO</option>
+                    <option value="MA">MA</option>
+                    <option value="MS">MS</option>
+                    <option value="MT">MT</option>
+                    <option value="MG">MG</option>
+                    <option value="PA">PA</option>
+                    <option value="PB">PB</option>
+                    <option value="PR">PR</option>
+                    <option value="PE">PE</option>
+                    <option value="PI">PI</option>
+                    <option value="RJ">RJ</option>
+                    <option value="RN">RN</option>
+                    <option value="RS">RS</option>
+                    <option value="RO">RO</option>
+                    <option value="RR">RR</option>
+                    <option value="SC">SC</option>
+                    <option value="SP">SP</option>
+                    <option value="SE">SE</option>
+                    <option value="TO">TO</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Hábitos</legend>
+                <p>Redes Sociais:</p>
+                <input type="checkbox" id="facebook" name="socialMedia" value="facebook">
+                <label for="facebook">Facebook</label>
+                <br>
+                <input type="checkbox" id="instagram" name="socialMedia" value="instagram">
+                <label for="instagram">Instagram</label>
+                <br>
+                <input type="checkbox" id="twitter" name="socialMedia" value="twitter">
+                <label for="twitter">Twitter</label>
+                <br>
+                <label for="estiloMusical">Estilo Musical:</label>
+                <input type="text" list="styletypes" name="styletype" id="estiloMusical">
+                <datalist id="styletypes">
+                    <option>Rock</option>
+                    <option>Pop</option>
+                    <option>Metal</option>
+                    <option>Clássica</option>
+                </datalist>
+                <br>
+                <label for="corFavorita">Cor Favorita:</label>
+                <input type="color" id="corFavorita" name="favColor">
+            </fieldset>
+
+            <fieldset>
+                <legend>Satisfação do Cliente</legend>
+                <p>Opinião:</p>
+                <input type="radio" id="excelente" name="opinion" value="excelente">
+                <label for="excelente">Excelente</label>
+                <br>
+                <input type="radio" id="bom" name="opinion" value="bom">
+                <label for="bom">Bom</label>
+                <br>
+                <input type="radio" id="mais-ou-menos" name="opinion" value="mais-ou menos">
+                <label for="mais-ou-menos">Mais ou menos</label>
+                <br>
+                <input type="radio" id="pessimo" name="opinion" value="pessimo">
+                <label for="pessimo">Péssimo</label>
+                <br>
+                <label for="textOpinion">Escreva o que achou:</label>
+                <textarea name="textOpinion" id="textOpinion">Digite aqui sua opinião...</textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Confirmação</legend>
+                <input type="checkbox" id="LGPD" name="confirmation" value="accept" required>
+                <label for="LGPD">Eu aceito compartilhar estas informações.</label>
+                <p class="aviso">*obrigatório</p>
+            </fieldset>
+            <div class="botoes">
+            <button title="enviar dados" class="botoes__botao" type="submit">Enviar</button>
+            <button title="limpar todos os dados" class="botoes__botao" type="reset">Limpar</button>
+            <a href="indx.html">link</a>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

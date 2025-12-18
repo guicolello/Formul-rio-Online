@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f9f9;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}  
+
+h1 {
+    text-align: center;
+}
+
+fieldset {
+    background-color: #ffffff;
+    margin: 1em;
+    padding: 1em;
+}
+
+legend {
+    font-weight: 500;
+}
+
+.aviso {
+    margin: 0;
+}
+
+input, select, textarea, p {
+    margin-bottom: 0.4em;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 0.4em;
+}
+
+input[type="color"] {
+    width: 50px;
+}
+
+textarea {
+    width: 100%;    
+}
+
+.botoes--file {
+    cursor: pointer;
+}
+
+.botoes {
+    text-align: right;
+}
+
+.botoes__botao {
+    padding: 0.5em;
+    font-size: medium;
+    cursor: pointer;
+}
+
+a {
+    color: transparent;
+}
